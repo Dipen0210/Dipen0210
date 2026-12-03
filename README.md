@@ -33,9 +33,9 @@
 | Product | What it does | Links |
 |---|---|---|
 | **MaintenanceAI** | AI platform for planning, scheduling, and managing industrial plant maintenance | [Live](https://maintenanceaitool.vercel.app/) · [PRD](https://boulder-skateboard-b79.notion.site/MaintenanceAI-PRD-40a960f66f8a81bfbfd5f472fab1d2ba) · [Repo](https://github.com/Dipen0210/MaintenanceAI) |
-| **ConsultAI** | AI consulting workspace for business evaluation at startups and SMBs | [Live](https://consultaitool.vercel.app/) · [PRD](https://boulder-skateboard-b79.notion.site/ConsultAI-PRD-40f960f66f8a81e19ab8d08a5935609b) · [Repo](https://github.com/Dipen0210/ConsultAI) |
 | **FinCity** | Open-world simulation game that teaches personal finance | [Live](https://fincity-game.vercel.app/) · [PRD](https://pickle-icicle-7ef.notion.site/Fincity-PRD-4083c6cdba008109b9d0edafbee21bb4) |
 | **Qengine** | Quant platform for portfolio optimization, strategy switching, multi-agent trading, and options hedging | [Live](https://qengine-four.vercel.app/) · [PRD](https://boulder-skateboard-b79.notion.site/Qengine-413960f66f8a80d4b517f50aaaae2f20) |
+| **ConsultAI** | AI consulting workspace for business evaluation at startups and SMBs | [Live](https://consultaitool.vercel.app/) · [PRD](https://boulder-skateboard-b79.notion.site/ConsultAI-PRD-40f960f66f8a81e19ab8d08a5935609b) · [Repo](https://github.com/Dipen0210/ConsultAI) |
 
 Qengine's engines: [portfolio-engine](https://github.com/Dipen0210/portfolio-engine) · [Strategy-Switcher-Engine](https://github.com/Dipen0210/Strategy-Switcher-Engine) · [Multi-Agent-Quant](https://github.com/Dipen0210/Multi-Agent-Quant) · [option-hedging](https://github.com/Dipen0210/option-hedging)
 
