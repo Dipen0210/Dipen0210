@@ -34,7 +34,7 @@
 |---|---|---|
 | **MaintenanceAI** | AI platform for planning, scheduling, and managing industrial plant maintenance | [Live](https://maintenanceaitool.vercel.app/) |
 | **FinCity** | Open-world simulation game that teaches personal finance | [Live](https://fincity-game.vercel.app/) |
-| **AIatomy** | 24 interactive AI playgrounds with LLM evaluation, guardrails, and execution tracing | [Live](https://aiatomy.vercel.app/) |
+| **AIatomy** | Interactive AI concepts learning platform | [Live](https://aiatomy.vercel.app/) |
 
 ---
 
