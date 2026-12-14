@@ -36,14 +36,6 @@
 | **FinCity** | Open-world simulation game that teaches personal finance | [Live](https://fincity-game.vercel.app/) |
 | **AIatomy** | 24 interactive AI playgrounds with LLM evaluation, guardrails, and execution tracing | [Live](https://aiatomy.vercel.app/) |
 
-### 🧠 AI Engineering
-
-| Project | What it does | Links |
-|---|---|---|
-| **SmartVendor** | AI supply chain and vendor intelligence with a price-aggregation engine | [Demo](https://www.youtube.com/watch?v=6XDisM5Hb2I) · [Repo](https://github.com/Dipen0210/smartVendor) |
-| **MedXAI** | Explainable 3D ResNet-18 that detects tampered lung CT scans (89% accuracy) | [Repo](https://github.com/Dipen0210/MedXAI) |
-| **TrajGuideAI** | Agentic vehicle trajectory analysis on a two-layer LSTM | [Repo](https://github.com/Dipen0210/TrajGuideAI) |
-
 ---
 
 ### 🛠 Stack
