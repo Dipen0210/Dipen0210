@@ -35,7 +35,7 @@
 | **MaintenanceAI** | AI platform for planning, scheduling, and managing industrial plant maintenance | [Live](https://maintenanceaitool.vercel.app/) |
 | **FinCity** | Open-world simulation game that teaches personal finance | [Live](https://fincity-game.vercel.app/) |
 | **AIatomy** | Interactive AI concepts learning platform | [Live](https://aiatomy.vercel.app/) |
-| **Qengine** | Quant platform for portfolio optimization, strategy switching, multi-agent trading, and options hedging | [Portfolio Engine](https://github.com/Dipen0210/portfolio-engine) · [Strategy Switcher](https://github.com/Dipen0210/Strategy-Switcher-Engine) · [Multi-Agent Quant](https://github.com/Dipen0210/Multi-Agent-Quant) · [Options Hedging](https://github.com/Dipen0210/option-hedging) |
+| **Qengine** | Quant platform for portfolio optimization, strategy switching, multi-agent trading, and options hedging | [Live](https://qengine-four.vercel.app/) · [Portfolio Engine](https://github.com/Dipen0210/portfolio-engine) · [Strategy Switcher](https://github.com/Dipen0210/Strategy-Switcher-Engine) · [Multi-Agent Quant](https://github.com/Dipen0210/Multi-Agent-Quant) · [Options Hedging](https://github.com/Dipen0210/option-hedging) |
 
 ---
 
